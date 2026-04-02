@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hélène — Your Women's Health Companion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ───────────────── NAV ───────────────── -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">Hélène</a>
+      <nav class="nav__links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#community">Community</a>
+      </nav>
+      <a href="#download" class="btn btn--sm">Get the app</a>
+    </div>
+  </header>
+
+  <!-- ───────────────── HERO ───────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <video class="hero__video" autoplay muted loop playsinline poster="assets/poster.jpg">
+        <!-- Replace with your actual video file -->
+        <source src="assets/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content">
+      <span class="hero__eyebrow">Your health. Your cycle. Your power.</span>
+      <h1 class="hero__title">
+        Know your body<br />
+        <em>deeply.</em>
+      </h1>
+      <p class="hero__sub">
+        Hélène is the AI-powered companion that listens, learns,
+        and guides you through every phase of your hormonal health.
+      </p>
+      <div class="hero__cta">
+        <a href="#download" class="btn btn--primary">Download — It's free</a>
+        <a href="#how" class="btn btn--ghost">See how it works</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ───────────────── STATS ───────────────── -->
+  <section class="stats">
+    <div class="stats__inner">
+      <div class="stat">
+        <span class="stat__num" data-target="50000">0</span>
+        <span class="stat__label">Women supported</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-target="4">0</span>
+        <span class="stat__label">Cycle phases tracked</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-target="98">0</span>
+        <span class="stat__label">% feel more understood</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── FEATURES ───────────────── -->
+  <section class="features" id="features">
+    <div class="features__header">
+      <h2 class="section-title">Everything your body is telling you</h2>
+      <p class="section-sub">Four pillars that work together, seamlessly.</p>
+    </div>
+
+    <div class="features__grid">
+
+      <div class="feature-card feature-card--large">
+        <div class="feature-card__tag">Cycle Intelligence</div>
+        <h3>Predict. Prepare.<br/>Thrive.</h3>
+        <p>AI that learns your unique rhythm and gives you personalised phase-by-phase guidance — not generic advice.</p>
+        <div class="feature-card__visual feature-card__visual--cycle"></div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-card__tag">Symptom Tracking</div>
+        <h3>Log in seconds.<br/>Understand in minutes.</h3>
+        <p>From mood to pain to energy — see patterns emerge over time.</p>
+        <div class="feature-card__visual feature-card__visual--track"></div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-card__tag">AI Companion</div>
+        <h3>Ask anything.<br/>Get real answers.</h3>
+        <p>A private, compassionate AI always ready to listen without judgement.</p>
+        <div class="feature-card__visual feature-card__visual--ai"></div>
+      </div>
+
+      <div class="feature-card feature-card--wide">
+        <div class="feature-card__tag">Community</div>
+        <h3>You are not alone.</h3>
+        <p>Connect with thousands of women navigating the same journey. Share, learn, and grow together.</p>
+        <div class="feature-card__visual feature-card__visual--community"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────────────── HOW IT WORKS ───────────────── -->
+  <section class="how" id="how">
+    <div class="how__inner">
+      <div class="how__text">
+        <h2 class="section-title">Built around<br/><em>you</em></h2>
+        <div class="how__steps">
+          <div class="how__step" data-step="1">
+            <span class="how__step-num">01</span>
+            <div>
+              <h4>Tell Hélène about yourself</h4>
+              <p>A gentle 3-minute onboarding that personalises everything from day one.</p>
+            </div>
+          </div>
+          <div class="how__step" data-step="2">
+            <span class="how__step-num">02</span>
+            <div>
+              <h4>Track what matters</h4>
+              <p>Log symptoms, mood, energy, sleep — or let smart reminders guide you.</p>
+            </div>
+          </div>
+          <div class="how__step" data-step="3">
+            <span class="how__step-num">03</span>
+            <div>
+              <h4>Receive your insights</h4>
+              <p>Weekly AI-generated reports that connect the dots your doctor never had time to.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="how__mockup">
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <div class="phone-ui">
+              <div class="phone-ui__header">Good morning, Sara ✨</div>
+              <div class="phone-ui__phase">Follicular Phase · Day 8</div>
+              <div class="phone-ui__bar">
+                <div class="phone-ui__fill" style="width:35%"></div>
+              </div>
+              <div class="phone-ui__cards">
+                <div class="phone-ui__card">🌙 Sleep quality · 7/10</div>
+                <div class="phone-ui__card">⚡ Energy · High</div>
+                <div class="phone-ui__card">💬 AI insight ready</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── QUOTE ───────────────── -->
+  <section class="quote-section">
+    <div class="quote-inner">
+      <div class="quote-mark">"</div>
+      <blockquote>
+        Hélène helped me understand my body in a way no doctor ever did.
+        I finally feel in control of my own health.
+      </blockquote>
+      <cite>— Camille, 29 · Paris</cite>
+    </div>
+  </section>
+
+  <!-- ───────────────── DOWNLOAD ───────────────── -->
+  <section class="download" id="download">
+    <div class="download__inner">
+      <h2 class="section-title">Start knowing yourself<br/>better — today.</h2>
+      <p class="section-sub">Free to download. No credit card. No compromises.</p>
+      <div class="download__btns">
+        <a href="#" class="store-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          App Store
+        </a>
+        <a href="#" class="store-btn store-btn--outline">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.64.24.99.2l12.6-7.27-2.75-2.76-10.84 9.83zM.54 1.52C.2 1.9 0 2.47 0 3.2v17.6c0 .73.2 1.3.55 1.67l.09.08 9.86-9.86v-.23L.63 1.44l-.09.08zM20.65 10.24l-2.79-1.61-3.1 3.1 3.1 3.1 2.8-1.62c.8-.46.8-1.21 0-1.97zM4.17.24l12.6 7.27-2.75 2.76L3.18.44a1.1 1.1 0 01.99-.2z"/></svg>
+          Google Play
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────── FOOTER ───────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo">Hélène</span>
+        <p>Empowering women through<br/>science and compassion.</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h5>Product</h5>
+          <a href="#">Features</a>
+          <a href="#">Community</a>
+          <a href="#">Insights</a>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer__col">
+          <h5>Legal</h5>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Hélène. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
